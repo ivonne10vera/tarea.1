@@ -1,0 +1,22 @@
+
+body{
+    /*background-color: yellow;*/
+    margin: 50px;
+    padding: 30px;
+    border: 10px;
+    border-style: solid;
+
+}
+h1{
+    background-color: blueviolet;
+}
+p{
+    background-color: aqua;
+    padding:20px ;
+    margin:15;
+    border: 15;
+    border-style: dashed;
+}
+.uno{
+    background-color: blueviolet;
+}
